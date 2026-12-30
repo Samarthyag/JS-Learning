@@ -8,7 +8,7 @@ const address = {
     postal: 119112,
 }
 console.log(info.name);
-const merged = {...info, ...address};
+const merged = Object.assign({}, info, address);
 console.log(merged);
 
 
